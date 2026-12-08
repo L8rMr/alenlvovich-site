@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alen Lvovich — Lvovich Online</title>
-<meta name="description" content="Alen Lvovich, Content and Marketing Budget Manager at Apple. Ten years of budgets, forecasting and accounting across advertising, media and streaming.">
+<meta name="description" content="Alen Lvovich, Content and Marketing Budget Manager at Apple. Ten years of budgets, forecasting, and accounting across advertising, media, and streaming.">
 <meta property="og:title" content="Alen Lvovich — Lvovich Online">
-<meta property="og:description" content="Sign on to see ten years of budgets, forecasts and finance in advertising, media and streaming.">
+<meta property="og:description" content="Sign on to see ten years of budgets, forecasts, and finance in advertising, media, and streaming.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://alenlvovich.com/">
 <meta property="og:image" content="https://alenlvovich.com/og-image.png">
@@ -98,7 +98,7 @@ const S = { stage:'signon', step:0, im:0, ch:0, mail:false, who:'Recruiter99', c
 let timers = [];
 const app = document.getElementById('app');
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const SERVICES = 'Apple TV, the Sports app, MLS, Friday Night Baseball and Apple Books';
+const SERVICES = 'Apple TV, the Sports app, MLS, Friday Night Baseball, and Apple Books';
 
 const IM = [
   { co:'Apple', status:'Online since 2024', dot:'#00C000', lines:[
@@ -136,19 +136,19 @@ const CH = [
     desc:'My activity monitor and file manager for Mac and Windows: a live "heart rate" for your computer that names what is slowing it down, one-click cleanup with Undo, a file manager, 18 tools, and 10 themes. Pro lets your phone control the computer from anywhere and pings you when an AI assistant is waiting on you.',
     link:{ href:'https://triage.fyi', label:'Visit triage.fyi', ext:true } },
   { mono:'RGI', color:'#CC3300', name:'RetroGaming Insider',
-    desc:'My mail-in console modding and resale business, with a store I built myself: pricing, checkout, orders and inventory.',
+    desc:'My mail-in console modding and resale business, with a store I built myself: pricing, checkout, orders, and inventory.',
     link:{ href:'https://retrogaminginsider.com', label:'Visit retrogaminginsider.com', ext:true } },
   { mono:'BQ', color:'#B8860B', name:'Bagel Quest',
-    desc:'A Pokémon-style game about my wife, our sheepadoodle and the best bagel in the five boroughs. Plays right in your browser.',
+    desc:'A Pokémon-style game about my wife, our sheepadoodle, and the best bagel in the five boroughs. Plays right in your browser.',
     link:{ href:'/bagel-quest/', label:'Play Bagel Quest' } },
   { mono:'TV', color:'#660099', name:'LvovichTV',
-    desc:'My own TV station: live, always-on channels with era-matched commercials, playing on a CRT you can tune, degauss and smack.',
+    desc:'My own TV station: live, always-on channels with era-matched commercials, playing on a CRT you can tune, degauss, and smack.',
     link:{ href:'/tv/', label:'Turn on LvovichTV' } },
   { mono:'PB', color:'#2B6CB0', icon:'/img/puzzlebro.png', name:'PuzzleBro',
     desc:'My jigsaw puzzle app for iPhone and iPad, live on the App Store: real photos, daily puzzles, puzzles from your own pictures, and pieces that snap together anywhere on the table. $1.99, no ads, works offline.',
     link:{ href:'https://apps.apple.com/us/app/puzzlebro/id6831681198', label:'Get PuzzleBro on the App Store', ext:true } },
   { mono:'ST', color:'#C26A00', name:'Signal Terminal',
-    desc:'My Bloomberg-style market terminal, running on free public data: a daily market brief with a regime score, ranked headlines, rates, sector rotation, SEC filings and a catalyst calendar. Type a ticker and go.',
+    desc:'My Bloomberg-style market terminal, running on free public data: a daily market brief with a regime score, ranked headlines, rates, sector rotation, SEC filings, and a catalyst calendar. Type a ticker and go.',
     link:{ href:'https://signal.alenlvovich.com', label:'Open Signal Terminal', ext:true } }
 ];
 const SL = ['Dialing','Connecting','Checking password'];
@@ -248,7 +248,7 @@ function viewOnline(){
     ['Occupation','Content and Marketing Budget Manager, Apple'],
     ['Finance systems','NetSuite (ERP implementation), SAP, QuickBooks'],
     ['Productivity','Microsoft Office full suite'],
-    ['AI','Claude and agentic AI workflows, MCP tool integrations, AI-assisted analysis and automation'],
+    ['AI','Claude and agentic AI workflows, MCP tool integrations, AI-assisted analysis, and automation'],
     ['Tool building','Self-hosted web apps and dashboards (Docker, GitHub, Cloudflare), HTML/JavaScript, Stripe e-commerce'],
     ['Personal quote','"I like Chinese food"']
   ].map(([k,v])=>`<div style="padding:6px 0;border-bottom:1px dotted var(--sh2)"><b style="display:block;font-size:12px;color:var(--accent)">${k}</b><span style="font-size:13px;line-height:1.4">${esc(v)}</span></div>`).join('');
@@ -327,7 +327,7 @@ function renderTasks(){
     t.appendChild(b);
   });
   const g = document.createElement('button');
-  g.className = 'bev'+(S.settings?' on':''); g.title = 'Wallpaper, theme and effects';
+  g.className = 'bev'+(S.settings?' on':''); g.title = 'Wallpaper, theme, and effects';
   g.innerHTML = '<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" style="vertical-align:-2px;margin-right:5px"><rect x="1.5" y="2" width="13" height="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 14h6M8 11v3" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 9l3-3 2 2 2-3 2 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>Settings';
   g.style.cssText = 'padding:2px 8px;min-height:32px;font-size:12px';
   g.dataset.w = 'settings';
